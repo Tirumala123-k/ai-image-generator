@@ -1,18 +1,39 @@
-# 🎤 Personal AI Assistant
+# AI Image Assistant
 
-A voice-enabled personal AI assistant built with Python.
-Supports voice input, text-to-speech output, Wikipedia knowledge, and OpenAI-powered reasoning.
+An AI-powered assistant that generates images based on your text prompts and automatically saves them to your local machine.
 
-## ✨ Features
-- 🎙️ Voice input (SpeechRecognition)
-- 🤖 AI responses (OpenAI)
-- 📚 Wikipedia-based factual answers
-- 🔊 Text-to-Speech (pyttsx3)
-- 🛠️ Tool-based architecture
+## 🚀 Features
 
-## 🚀 Quick Start
+* **Text-to-Image Generation:** precise image creation based on natural language descriptions.
+* **Auto-Save:** Automatically saves generated images to a designated local folder.
+* **Interactive Interface:** Simple command-line or GUI interface for easy interaction.
 
-### 1. Clone repository
+## 🛠️ Tech Stack
+
+* **Language:** [e.g., Python / Node.js]
+* **AI Model:** [e.g., OpenAI DALL-E 3 / Stable Diffusion / Midjourney API]
+* **Libraries:** [e.g., `openai`, `requests`, `PIL`]
+
+## ⚙️ Installation
+
+1.  Clone the repository:
+    ```bash
+    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+    ```
+2.  Install dependencies:
+    ```bash
+    pip install -r requirements.txt
+    # OR if using Node
+    npm install
+    ```
+3.  Set up your API Key:
+    * Create a `.env` file and add your key: `API_KEY=your_key_here`
+
+## 📖 Usage
+
+Run the application:
+
 ```bash
-git clone https://github.com/Tirumala123-k/personal-ai-assistant.git
-cd personal-ai-assistant
+python main.py
+# OR
+node index.js
